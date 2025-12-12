@@ -1,0 +1,14 @@
+langchain
+langchain-google-genai
+langgraph
+langserve[all]
+fastapi
+uvicorn
+streamlit
+chromadb
+pypdf
+python-dotenv
+python-multipart
+langchain-ollama
+langchain-chroma
+langchain_community
